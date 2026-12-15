@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#213d2e"/>
+  <rect x="10" y="10" width="220" height="220" rx="20" fill="none" stroke="#c9a24d" stroke-width="4"/>
+  <!-- cúpula de vidro da máquina ticker -->
+  <path d="M70 108 a50 50 0 0 1 100 0 z" fill="#9fc4b2" opacity="0.55"/>
+  <path d="M70 108 a50 50 0 0 1 100 0" fill="none" stroke="#c9a24d" stroke-width="5"/>
+  <circle cx="120" cy="52" r="7" fill="#c9a24d"/>
+  <!-- mecanismo -->
+  <circle cx="120" cy="92" r="17" fill="none" stroke="#e8d9a8" stroke-width="5"/>
+  <circle cx="120" cy="92" r="4" fill="#e8d9a8"/>
+  <path d="M120 75 v-9 M120 118 v-9 M103 92 h-9 M146 92 h-9 M108 80 l-6-6 M138 110 l-6-6 M132 80 l6-6 M102 110 l6-6" stroke="#e8d9a8" stroke-width="4" stroke-linecap="round"/>
+  <!-- base de madeira/latão -->
+  <rect x="58" y="108" width="124" height="16" rx="4" fill="#a37f33"/>
+  <rect x="48" y="196" width="144" height="14" rx="4" fill="#a37f33"/>
+  <!-- fita de papel saindo da máquina -->
+  <path d="M84 124 q-14 26 4 40 q16 12 6 32 l44 0 q10-20-6-32 q-18-14-4-40 z" fill="#f6eed3"/>
+  <path d="M84 124 q-14 26 4 40 q16 12 6 32 M128 124 q14 26-4 40 q-16 12-6 32" fill="none" stroke="#b8a678" stroke-width="3"/>
+  <!-- linha de cotações impressa na fita -->
+  <polyline points="88,182 98,168 106,174 114,156 122,162 130,146" fill="none" stroke="#2e4634" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="130" cy="146" r="4" fill="#b3543f"/>
+</svg>
